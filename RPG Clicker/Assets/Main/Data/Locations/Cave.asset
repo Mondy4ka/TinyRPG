@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69461518af621bd45a4ff615da837230, type: 3}
+  m_Name: Cave
+  m_EditorClassIdentifier: 
+  Name: "\u041F\u0435\u0449\u0435\u0440\u0430"
+  Background: {fileID: 21300000, guid: 67024890d53dc0d4ea6a30909fdfcfc4, type: 3}
+  RequireLevel: 5
+  Enemies:
+  - _enemyConfig: {fileID: 11400000, guid: 1647048426e8f6f4489b864f31da0565, type: 2}
+    _chance: 0.7
+  - _enemyConfig: {fileID: 11400000, guid: 9671704e6bbcda14a9643346e4ebee80, type: 2}
+    _chance: 0.3
+  - _enemyConfig: {fileID: 11400000, guid: c6f566eaade3dbe438ee89fbf0646b45, type: 2}
+    _chance: 0.01
